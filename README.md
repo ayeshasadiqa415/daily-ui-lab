@@ -2,6 +2,8 @@
 
 Small, working UI features. Each one is built twice, once in **React with TypeScript** and once in **Vue 3 with JavaScript**, on a shared, tested TypeScript core. The app shows both versions side by side.
 
+[![CI](https://github.com/ayeshasadiqa415/daily-ui-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/ayeshasadiqa415/daily-ui-lab/actions/workflows/ci.yml)
+
 ## Features
 
 | Date | Feature | What it does |
