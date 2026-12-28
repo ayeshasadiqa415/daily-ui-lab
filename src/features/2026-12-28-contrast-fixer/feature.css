@@ -1,0 +1,8 @@
+.cf-fields { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; margin-bottom: 1rem; }
+.cf-field { display: grid; gap: 0.25rem; align-content: start; font-size: 0.9rem; }
+.cf-field:last-child { grid-column: 1 / -1; }
+.cf-field input, .cf-field select { width: 100%; padding: 0.5rem; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); }
+.cf-field [aria-invalid='true'] { border-color: light-dark(#b3261e, #ff8a80); }
+.cf-sample { display: flex; flex-wrap: wrap; gap: 0.5rem; padding: 1rem; border: 1px solid var(--line); border-radius: 6px; margin-bottom: 0.5rem; }
+.cf-sample span { margin-left: auto; font-variant-numeric: tabular-nums; }
+.cf-verdict { margin: 0.75rem 0 0; }
