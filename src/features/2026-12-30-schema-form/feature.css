@@ -1,0 +1,18 @@
+.sf { --sf-error: light-dark(#a8322a, #ff9d92); }
+.sf form { display: grid; gap: 0.9rem; margin-top: 1.5rem; }
+.sf-field { display: grid; gap: 0.25rem; }
+.sf-field label { font-size: 0.9rem; font-weight: 600; }
+.sf-field label span { font-weight: 400; color: var(--muted); }
+.sf-field small { color: var(--muted); }
+.sf-field small:empty { display: none; }
+.sf-field .sf-error { color: var(--sf-error); }
+.sf-field input:not([type='checkbox']), .sf-field select, .sf-field textarea { width: 100%; padding: 0.5rem; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); }
+.sf-field textarea, .sf pre { font-family: ui-monospace, monospace; font-size: 0.8rem; line-height: 1.45; }
+.sf-field textarea { resize: vertical; }
+.sf-field :is(input, select, textarea)[aria-invalid='true'] { border-color: var(--sf-error); }
+.sf-check { grid-template-columns: auto 1fr; align-items: center; column-gap: 0.5rem; }
+.sf-check input { order: -1; width: 1.1rem; height: 1.1rem; margin: 0; }
+.sf-check small { grid-column: 1 / -1; }
+.sf-submit { justify-self: start; padding: 0.55rem 1.25rem; border: 0; border-radius: 6px; background: var(--accent); color: var(--surface); font-weight: 600; cursor: pointer; }
+.sf h3 { margin: 1.5rem 0 0.5rem; font-size: 1rem; }
+.sf pre { margin: 0; padding: 0.75rem; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); overflow-x: auto; }
