@@ -8,6 +8,7 @@ Small, working UI features. Each one is built twice, once in **React with TypeSc
 
 | Date | Feature | What it does |
 | --- | --- | --- |
+| 2026-12-31 | [Sign-in walkthrough](src/features/2026-12-31-sign-in-walkthrough) | Steps through an OAuth 2.0 and OpenID Connect sign-in with real PKCE values, and shows how attacks on it fail. |
 | 2026-12-30 | [Schema form](src/features/2026-12-30-schema-form) | Turns a JSON schema into a working form with conditional fields, validation and typed output. |
 | 2026-12-29 | [Role permission matrix](src/features/2026-12-29-role-permission-matrix) | Edits roles that inherit from each other, and explains why each permission is allowed or denied. |
 | 2026-12-28 | [Contrast fixer](src/features/2026-12-28-contrast-fixer) | Finds the closest text colour that passes WCAG contrast, keeping the original hue. |

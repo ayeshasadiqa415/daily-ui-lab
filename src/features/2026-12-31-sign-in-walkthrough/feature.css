@@ -1,0 +1,20 @@
+.siw { --siw-ok: light-dark(#0b6b4f, #63d3ab); --siw-bad: light-dark(#a8322a, #ff9d92); }
+.siw-bar { display: grid; grid-template-columns: 1fr auto; gap: 0.25rem 0.5rem; }
+.siw-bar label { grid-column: 1 / -1; font-size: 0.9rem; font-weight: 600; }
+.siw select, .siw-bar button, .siw-nav button { padding: 0.5rem 0.75rem; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); min-width: 0; }
+.siw button { cursor: pointer; }
+.siw button:disabled { cursor: default; opacity: 0.55; }
+.siw-steps { margin: 1.25rem 0; padding: 0 0 0 1.5rem; }
+.siw-steps li::marker { color: var(--muted); font-variant-numeric: tabular-nums; }
+.siw-steps button { padding: 0.15rem 0.35rem; border: 0; border-radius: 4px; background: none; color: var(--accent); text-align: left; }
+.siw-steps button:hover { text-decoration: underline; }
+.siw-steps [aria-current] { color: var(--text); font-weight: 600; background: var(--bg); }
+.siw h3 { margin: 0; font-size: 1rem; }
+.siw p { margin: 0.25rem 0 0.75rem; }
+.siw pre { margin: 0; padding: 0.75rem; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); font: 0.8rem/1.5 ui-monospace, monospace; white-space: pre-wrap; overflow-wrap: anywhere; }
+.siw-checks { list-style: none; margin: 0.75rem 0 0; padding: 0; font-size: 0.9rem; }
+.siw-ok strong { color: var(--siw-ok); }
+.siw-bad strong { color: var(--siw-bad); }
+.siw-checks strong { display: inline-block; width: 2.5rem; }
+.siw .siw-outcome { margin: 0.75rem 0 0; padding-top: 0.75rem; border-top: 1px solid var(--line); }
+.siw-nav { display: flex; gap: 0.5rem; margin-top: 1rem; }
