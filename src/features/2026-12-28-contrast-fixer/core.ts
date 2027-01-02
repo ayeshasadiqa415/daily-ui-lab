@@ -22,7 +22,7 @@ export function parseHex(input: string): Rgb | null {
   return [0, 2, 4].map((i) => parseInt(hex.slice(i, i + 2), 16) / 255) as Rgb
 }
 
-const toHex = (rgb: Rgb): string =>
+export const toHex = (rgb: Rgb): string =>
   '#' + rgb.map((c) => Math.round(c * 255).toString(16).padStart(2, '0')).join('')
 
 const toLinear = (c: number): number => (c <= 0.04045 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4)
@@ -40,7 +40,7 @@ export function contrast(a: Rgb, b: Rgb): number {
 }
 
 // Oklab conversion matrices: https://bottosson.github.io/posts/oklab/
-function toOklab(rgb: Rgb): Rgb {
+export function toOklab(rgb: Rgb): Rgb {
   const [r, g, b] = rgb.map(toLinear)
   const l = Math.cbrt(0.4122214708 * r + 0.5363325363 * g + 0.0514459929 * b)
   const m = Math.cbrt(0.2119034982 * r + 0.6806995451 * g + 0.1073969566 * b)
@@ -66,7 +66,7 @@ function oklabToLinear([L, a, b]: Rgb): Rgb {
 const inGamut = (rgb: Rgb): boolean => rgb.every((c) => c >= -0.0001 && c <= 1.0001)
 
 /** Same hue at a new lightness, giving up only as much chroma as sRGB requires. */
-function atLightness([, a, b]: Rgb, lightness: number): Rgb {
+export function atLightness([, a, b]: Rgb, lightness: number): Rgb {
   const scaled = (k: number): Rgb => oklabToLinear([lightness, a * k, b * k])
   let keep = 1
   if (!inGamut(scaled(1))) {

@@ -1,0 +1,19 @@
+.tb-fields { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; margin-bottom: 1.25rem; font-size: 0.9rem; }
+.tb-fields > * { display: grid; gap: 0.25rem; align-content: start; min-width: 0; }
+.tb-fields input, .tb-fields select { width: 100%; min-width: 0; height: 2.6rem; padding: 0 0.5rem; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); }
+.tb-fields input[type='file'] { padding: 0.5rem; font-size: 0.8rem; }
+.tb-color { display: flex; gap: 0.5rem; }
+.tb-fields input[type='color'] { flex: 0 0 2.6rem; padding: 0.2rem; }
+.tb-error { color: light-dark(#a8322a, #ff9d92); }
+.tb-field button, .tb-copy button { padding: 0.45rem 0.75rem; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); cursor: pointer; }
+.tb-preview { padding: 1rem; margin-bottom: 0.75rem; border: 1px solid var(--line); border-radius: 6px; background: var(--brand-background); color: var(--brand-text); }
+.tb-card { display: grid; justify-items: start; gap: 0.35rem; padding: 1rem; border: 1px solid var(--brand-border); border-radius: var(--brand-radius); background: var(--brand-surface); }
+.tb-card img { max-width: 10rem; max-height: 2.5rem; }
+.tb-card p { margin: 0; }
+.tb-card small { color: var(--brand-muted); }
+.tb-card a { color: var(--brand-link); }
+.tb-card button { margin-top: 0.5rem; padding: 0.5rem 1rem; border: 0; border-radius: var(--brand-radius); background: var(--brand-primary); color: var(--brand-on-primary); font-weight: 600; cursor: pointer; }
+.tb-card button:hover { background: var(--brand-primary-hover); }
+.tb-card :focus-visible { outline-color: var(--brand-link); }
+.tb-copy { display: flex; align-items: center; gap: 0.75rem; margin: 1rem 0 0.5rem; font-size: 0.9rem; }
+.tb pre { max-height: 14rem; margin: 0; padding: 0.75rem; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); font: 0.8rem/1.5 ui-monospace, monospace; overflow: auto; }

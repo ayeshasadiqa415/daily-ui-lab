@@ -8,6 +8,7 @@ Small, working UI features. Each one is built twice, once in **React with TypeSc
 
 | Date | Feature | What it does |
 | --- | --- | --- |
+| 2027-01-02 | [White-label theme builder](src/features/2027-01-02-theme-builder) | Turns one brand colour or a logo into readable light and dark themes, ready to copy as CSS. |
 | 2027-01-01 | [Onboarding planner](src/features/2027-01-01-onboarding-planner) | Plans a new hire’s first weeks with working-day due dates and tasks that wait for each other. Saves in the browser. |
 | 2026-12-31 | [Sign-in walkthrough](src/features/2026-12-31-sign-in-walkthrough) | Steps through an OAuth 2.0 and OpenID Connect sign-in with real PKCE values, and shows how attacks on it fail. |
 | 2026-12-30 | [Schema form](src/features/2026-12-30-schema-form) | Turns a JSON schema into a working form with conditional fields, validation and typed output. |
